@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Project - Survey Form</title>
+  <!-- Google Fonts untuk Sixtyfour Convergence & Qwigley -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Qwigley&family=Sixtyfour+Convergence&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <div class="page-wrapper">
+    <!-- Header Banner -->
+    <header class="top-banner">
+      <h1 class="main-title">CSS PROJECT</h1>
+    </header>
+
+    <!-- Quick Info / Name & Major Bar -->
+    <section class="quick-bar">
+      <div class="quick-group">
+        <label for="quick-name">Name :</label>
+        <input type="text" id="quick-name" name="quick-name" />
+      </div>
+      <div class="quick-group">
+        <label for="quick-major">Major :</label>
+        <input type="text" id="quick-major" name="quick-major" />
+      </div>
+      <button type="button" class="btn-info">Submit your information</button>
+    </section>
+
+    <!-- Survey Form Title Section -->
+    <section class="survey-header">
+      <h2 class="survey-title">Survey Form</h2>
+      <p class="survey-subtitle">
+        Please fill this form as best as you can! Following all the CSS rules. Thank you so much. GBU as always.
+      </p>
+    </section>
+
+    <!-- Main Form -->
+    <form class="survey-form" action="#" method="post">
+      <!-- Card 1: Your Details -->
+      <fieldset class="card card-green">
+        <legend class="badge badge-green">Your Details:</legend>
+
+        <div class="form-row">
+          <label for="email" class="row-label">Email :</label>
+          <input type="email" id="email" name="email" class="input-email" />
+        </div>
+
+        <div class="form-row">
+          <span class="row-label">Gender :</span>
+          <div class="inline-options">
+            <label class="option-item">
+              <input type="radio" name="gender" value="Female" /> Female
+            </label>
+            <label class="option-item">
+              <input type="radio" name="gender" value="Male" /> Male
+            </label>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="grade" class="row-label">Grade :</label>
+          <select id="grade" name="grade" class="select-grade">
+            <option value="Freshman" selected>Freshman</option>
+            <option value="Sophomore">Sophomore</option>
+            <option value="Junior">Junior</option>
+            <option value="Senior">Senior</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <!-- Card 2: Questions -->
+      <fieldset class="card card-orange">
+        <legend class="badge badge-orange">Questions :</legend>
+
+        <div class="question-block">
+          <label for="semester" class="question-label">How is your semester going?</label>
+          <select id="semester" name="semester" class="select-semester">
+            <option value="Best" selected>Best</option>
+            <option value="Good">Good</option>
+            <option value="Okay">Okay</option>
+            <option value="Challenging">Challenging</option>
+          </select>
+        </div>
+
+        <div class="question-block">
+          <span class="question-label">What class are you struggling with?</span>
+          <div class="inline-options">
+            <label class="option-item">
+              <input type="checkbox" name="struggling" value="Web" /> Web
+            </label>
+            <label class="option-item">
+              <input type="checkbox" name="struggling" value="Python" /> Python
+            </label>
+            <label class="option-item">
+              <input type="checkbox" name="struggling" value="English" /> English
+            </label>
+            <label class="option-item">
+              <input type="checkbox" name="struggling" value="Math" /> Math
+            </label>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <span class="question-label">What day do you like the most?</span>
+          <div class="inline-options">
+            <label class="option-item">
+              <input type="radio" name="favorite-day" value="Monday" /> Monday
+            </label>
+            <label class="option-item day-red">
+              <input type="radio" name="favorite-day" value="Tuesday" /> Tuesday
+            </label>
+            <label class="option-item day-red">
+              <input type="radio" name="favorite-day" value="Wednesday" /> Wednesday
+            </label>
+            <label class="option-item">
+              <input type="radio" name="favorite-day" value="Thursday" /> Thursday
+            </label>
+            <label class="option-item">
+              <input type="radio" name="favorite-day" value="Friday" /> Friday
+            </label>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <label for="comments" class="question-label">Comments</label>
+          <textarea id="comments" name="comments" rows="4" class="textarea-comments"></textarea>
+        </div>
+      </fieldset>
+
+      <!-- Footer Links & Submit -->
+      <div class="form-footer">
+        <div class="top-link-bar">
+          <a href="#top" class="go-to-top">Go to the Top</a>
+        </div>
+        <div class="submit-bar">
+          <button type="submit" class="btn-submit">Submit review</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
